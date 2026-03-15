@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>Ridki Ramdani — Web Developer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="#home">Ridki<span class="brand-accent">.</span></a>
+
+            <nav class="nav" aria-label="Primary">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <button id="themeToggle" class="icon-btn" aria-label="Toggle dark mode">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+        </div>
+    </header>
+    <main>
+        <section class="hero" id="home">
+            <div class="container hero-inner">
+                <h1 class="hero-title">Hi, I'm Ridki Ramdani</h1>
+                <p class="hero-subtitle">
+                    <span class="typewriter" data-words='["Web Developer", "UI/UX Enthusiast", "JavaScript Lover"]'></span>
+                </p>
+
+                <div class="hero-actions">
+                    <button id="hireBtn">Hire Me</button>
+                    <a href="#projects" class="secondary">View Projects</a>
+                </div>
+            </div>
+        </section>
+
+    <section id="about" class="section" data-animate>
+        <div class="container">
+            <h2>About Me</h2>
+            <p class="lead">
+                I'm a passionate web developer who builds modern, responsive web experiences.
+                I enjoy turning ideas into polished products using clean code and delightful interactions.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills" class="section" data-animate>
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills">
+                <div class="card">HTML</div>
+                <div class="card">CSS</div>
+                <div class="card">JavaScript</div>
+                <div class="card">React</div>
+                <div class="card">Tailwind</div>
+                <div class="card">VS Code</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section" data-animate>
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="projects">
+                <article class="project">
+                    <h3>Online Shop</h3>
+                    <p>Modern e-commerce UI with shopping cart interactions and filterable products.</p>
+                    <a href="https://first-online-shop-web.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="See details for Online Shop">See demo</a>
+                </article>
+
+                <article class="project">
+                    <h3>Web3 Dashboard</h3>
+                    <p>Dashboard UI for crypto portfolios with real-time charts and wallet connectivity.</p>
+                    <a href="#" class="project-link" aria-label="See details for Web3 Dashboard">See demo</a>
+                </article>
+
+                <article class="project">
+                    <h3>Portfolio Website</h3>
+                    <p>A personal portfolio template with smooth scrolling and theme toggle support.</p>
+                    <a href="https://my-portofolio--ridkiramdani27.replit.app/" target="_blank" rel="noopener noreferrer" aria-label="See details for Portfolio Website">See demo</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section" data-animate>
+        <div class="container">
+            <h2>Contact Me</h2>
+            <div class="contact-content">
+                <form class="contact-form" action="https://formspree.io/f/your-form-id" method="POST">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+
+                <div class="contact-info">
+                    <a class="contact-item" href="mailto:ridkirmdani27@gmail.com">
+                        <i class="fa-regular fa-envelope"></i>
+                        <span>ridkirmdani27@gmail.com</span>
+                    </a>
+                    <a class="contact-item" href="https://wa.me/+62895803164568" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+62 895-8031-64568</span>
+                    </a>
+                    <a class="contact-item" href="https://instagram.com/ridkiramdani46" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-instagram"></i>
+                        <span>@ridkiramdani46</span>
+                    </a>
+                    <a class="contact-item" href="https://www.linkedin.com/in/ridki-ramdani-520014383" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-linkedin"></i>
+                        <span>linkedin.com/in/Ridki Ramdani</span>
+                    </a>
+                    <a class="contact-item" href="https://github.com/ridkiramdani27" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-github"></i>
+                        <span>github.com/ridkiramdani</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Ridki Ramdani. Designed with ☕ and code.</p>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Scroll back to top">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
